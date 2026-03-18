@@ -109,7 +109,8 @@ a {
     background: var(--tertiary-color);
 }
 
-.nav-link.active::after {
+.nav-link.active::after,
+.nav-link:hover::after {
     transform: scale(1);
 }
 
